@@ -217,28 +217,10 @@ rtp://233.50.201.169:5140?fcc=115.233.42.69:8027&fcc-type=huawei
 rtp://233.50.202.11:5140?fcc=115.233.42.69:8027&fcc-type=huawei
 #EXTINF:-1 tvg-id="衢州公共" tvg-name="衢州公共" tvg-logo="/Logo/衢州公共.png" group-title="地方",衢州公共
 rtp://233.50.202.12:5140?fcc=115.233.42.69:8027&fcc-type=huawei
-#EXTINF:-1 tvg-id="多彩文体" tvg-name="多彩文体" tvg-logo="/Logo/多彩文体.png" group-title="付费",多彩文体
-rtp://233.50.201.189:5140?fcc=115.233.42.69:8027&fcc-type=huawei
-#EXTINF:-1 tvg-id="都市剧场" tvg-name="都市剧场" tvg-logo="/Logo/都市剧场.png" group-title="付费",都市剧场
-rtp://233.50.201.190:5140?fcc=115.233.42.69:8027&fcc-type=huawei
-#EXTINF:-1 tvg-id="法治天地" tvg-name="法治天地" tvg-logo="/Logo/法治天地.png" group-title="付费" catchup="default" catchup-source="rtsp://115.233.42.69/PLTV/88888913/224/3221229323/72486984.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",法治天地
-rtp://233.50.201.191:5140?fcc=115.233.42.69:8027&fcc-type=huawei
-#EXTINF:-1 tvg-id="动漫秀场" tvg-name="动漫秀场" tvg-logo="/Logo/动漫秀场.png" group-title="付费",动漫秀场
-rtp://233.50.201.184:5140?fcc=115.233.42.69:8027&fcc-type=huawei
-#EXTINF:-1 tvg-id="游戏风云" tvg-name="游戏风云" tvg-logo="/Logo/游戏风云.png" group-title="付费",游戏风云
-rtp://233.50.201.183:5140?fcc=115.233.42.69:8027&fcc-type=huawei
-#EXTINF:-1 tvg-id="乐游" tvg-name="乐游" tvg-logo="/Logo/乐游.png" group-title="付费",乐游
-rtp://233.50.201.185:5140?fcc=115.233.42.69:8027&fcc-type=huawei
-#EXTINF:-1 tvg-id="金色学堂" tvg-name="金色学堂" tvg-logo="/Logo/金色学堂.png" group-title="付费",金色学堂
-rtp://233.50.201.186:5140?fcc=115.233.42.69:8027&fcc-type=huawei
-#EXTINF:-1 tvg-id="生活时尚" tvg-name="生活时尚" tvg-logo="/Logo/生活时尚.png" group-title="付费",生活时尚
-rtp://233.50.201.187:5140?fcc=115.233.42.69:8027&fcc-type=huawei
 #EXTINF:-1 tvg-id="快乐垂钓" tvg-name="快乐垂钓" tvg-logo="/Logo/快乐垂钓.png" group-title="付费",快乐垂钓
 rtp://233.50.201.109:5140?fcc=115.233.42.69:8027&fcc-type=huawei
 #EXTINF:-1 tvg-id="新动漫" tvg-name="新动漫" tvg-logo="/Logo/新动漫.png" group-title="付费" catchup="default" catchup-source="rtsp://115.233.42.69/TVOD/88888913/224/3221229500/152252632.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",新动漫
 rtp://233.50.201.221:5140?fcc=115.233.42.69:8027&fcc-type=huawei
-#EXTINF:-1 tvg-id="东方财经" tvg-name="东方财经" tvg-logo="/Logo/东方财经.png" group-title="其他",东方财经
-rtp://233.50.201.128:5140?fcc=115.233.42.69:8027&fcc-type=huawei
 #EXTINF:-1 tvg-id="第一财经" tvg-name="第一财经" tvg-logo="/Logo/第一财经.png" group-title="其他",第一财经
 rtp://233.50.200.125:5140?fcc=115.233.42.69:8027&fcc-type=huawei
 #EXTINF:-1 tvg-id="环球旅游" tvg-name="环球旅游" tvg-logo="/Logo/环球旅游.png" group-title="其他",环球旅游
