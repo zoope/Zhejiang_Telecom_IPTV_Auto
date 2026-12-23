@@ -59,6 +59,16 @@ rtp://233.50.202.107:5140?fcc=115.233.42.69:8027&fcc-type=huawei
 rtp://233.50.202.109:5140?fcc=115.233.42.69:8027&fcc-type=huawei
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="/Logo/山东卫视.png" group-title="4K超高清",山东卫视4K
 rtp://233.50.202.108:5140?fcc=115.233.42.69:8027&fcc-type=huawei
+#EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="/Logo/贵州卫视4K.png" group-title="4K超高清" catchup="default" catchup-source="rtsp://115.233.42.69/TVOD/88888913/224/3221229478/157827709.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",贵州卫视4K
+rtp://233.50.202.120:5140?fcc=115.233.42.69:8027&fcc-type=huawei
+#EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="/Logo/辽宁卫视4K.png" group-title="4K超高清" catchup="default" catchup-source="rtsp://115.233.42.69/TVOD/88888913/224/3221229481/157827766.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",辽宁卫视4K
+rtp://233.50.202.121:5140?fcc=115.233.42.69:8027&fcc-type=huawei
+#EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="/Logo/重庆卫视4K.png" group-title="4K超高清" catchup="default" catchup-source="rtsp://115.233.42.69/TVOD/88888913/224/3221229492/157827807.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",重庆卫视4K
+rtp://233.50.202.122:5140?fcc=115.233.42.69:8027&fcc-type=huawei
+#EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="/Logo/天津卫视4K.png" group-title="4K超高清" catchup="default" catchup-source="rtsp://115.233.42.69/TVOD/88888913/224/3221229503/157827821.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",天津卫视4K
+rtp://233.50.202.124:5140?fcc=115.233.42.69:8027&fcc-type=huawei
+#EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="/Logo/江西卫视4K.png" group-title="4K超高清" catchup="default" catchup-source="rtsp://115.233.42.69/TVOD/88888913/224/3221229489/157827853.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",江西卫视4K
+rtp://233.50.202.123:5140?fcc=115.233.42.69:8027&fcc-type=huawei
 #EXTINF:-1 tvg-id="多彩文体" tvg-name="多彩文体" tvg-logo="/Logo/多彩文体.png" group-title="4K超高清",多彩文体4K
 rtp://233.50.200.52:5140?fcc=115.233.42.69:8027&fcc-type=huawei
 #EXTINF:-1 tvg-id="BesTV-1" tvg-name="BesTV-1" tvg-logo="/Logo/BesTV.png" group-title="4K超高清",BesTV-1
