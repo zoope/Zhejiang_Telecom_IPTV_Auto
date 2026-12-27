@@ -241,18 +241,57 @@ def generate(config: dict[str, str], csv_source: str | None = None, unicast_sour
     return "\n".join(output) + "\n"
 
 
+def playlist_rows(text):
+    lines = text.splitlines()
+    if not lines or not lines[0].startswith("#EXTM3U") or len(lines) % 2 != 1:
+        raise ValueError("Invalid playlist structure")
+    rows = {}
+    for info, url in zip(lines[1::2], lines[2::2]):
+        if not info.startswith("#EXTINF:") or not url.startswith("rtp://"):
+            raise ValueError("Invalid playlist entry")
+        key = (info.rsplit(",", 1)[-1], url.split("?", 1)[0])
+        if key in rows:
+            raise ValueError("Duplicate playlist entry")
+        rows[key] = (info, url)
+    if not rows:
+        raise ValueError("Empty playlist")
+    return rows
+
+
+def protect(previous, current):
+    old, new = playlist_rows(previous), playlist_rows(current)
+    pending = {"missing_channels": [], "missing_replays": []}
+    for key, pair in old.items():
+        if key not in new:
+            pending["missing_channels"].append(key[0])
+            new[key] = pair
+        elif 'catchup-source="' in pair[0] and 'catchup-source="' not in new[key][0]:
+            pending["missing_replays"].append(key[0])
+            new[key] = (pair[0], new[key][1])
+    lines = [current.splitlines()[0]]
+    for pair in new.values():
+        lines.extend(pair)
+    return "\n".join(lines) + "\n", pending
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--config", default="config.json")
     parser.add_argument("--csv", help="optional local multicast CSV path")
     parser.add_argument("--unicast-csv", help="optional local unicast CSV path")
     parser.add_argument("--output", help="override output path")
+    parser.add_argument("--review", help="write pending upstream removals as JSON")
     args = parser.parse_args()
 
     config_path = Path(args.config)
     config = json.loads(config_path.read_text(encoding="utf-8"))
     output_path = Path(args.output or config.get("output", "Zhejiang_Telecom_IPTV.m3u"))
     content = generate(config, args.csv, args.unicast_csv)
+    baseline = config_path.parent / config.get("output", "Zhejiang_Telecom_IPTV.m3u")
+    if baseline.exists() or args.review:
+        content, pending = protect(baseline.read_text(encoding="utf-8"), content)
+        if args.review:
+            Path(args.review).write_text(json.dumps(pending, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     with output_path.open("w", encoding="utf-8", newline="\n") as handle:
         handle.write(content)
     entries = content.count("#EXTINF")
