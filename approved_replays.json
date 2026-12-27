@@ -1,0 +1,176 @@
+{
+  "CCTV1综合": [
+    "b57160dc4f46118e7c3b0c6b05013aa15e8044549146bf4d1d3ecd97e7ac90fc"
+  ],
+  "CCTV2财经": [
+    "d487385ace5a726f0aff0e357cfd9b3a5035475f86757a9e719e0a1da0d129bd"
+  ],
+  "CCTV4中文国际": [
+    "6dec6bb49c4a1da48f63e381fc615c7bc63409a2e74c892d121b92a4254c52a4"
+  ],
+  "CCTV7国防军事": [
+    "f539216dca770c276fdcaa0866cc4c735f4a4a9816c6eed7c8012095bb0f3842"
+  ],
+  "CCTV9纪录": [
+    "846f80a33ae0476c9a18b4cd2b0bcceb604c76853d7f22aec89098cc5118b26c"
+  ],
+  "CCTV10科教": [
+    "e0e25856ee854a1a6053b148b3d4b773d1d79a300b9b1ade5cf3275babc5cdfe"
+  ],
+  "CCTV11戏曲": [
+    "9060cb5bfcc7fa63c63230406aa50e48301db5d59d85e10cd2103a2b1410bcb1"
+  ],
+  "CCTV12社会与法": [
+    "8a8334a78cac90a5714b562eb56302b0bafe708b7cbff6139529488509ab33e8"
+  ],
+  "CCTV13新闻": [
+    "7f53f77a6afcd4171e5ff619df4a92634ecf53de4a37b797a9d53e1285bb215a"
+  ],
+  "CCTV14少儿": [
+    "ca41c1db970d0b71390d6d253ca8b53c40de1fbdff44b2394d6ba23d9f674752"
+  ],
+  "CCTV15音乐": [
+    "acde6cdebe8725e7ae158833c8b0038c849178149613656bc8e7e814b3a142af"
+  ],
+  "CCTV17农业农村": [
+    "8740abdeccbe5725de40660403efa7f40fbb1de4df3e669957002f76a20311c8"
+  ],
+  "CCTV-4K": [
+    "530c1abef691f82d779a183113f88a1193acedbeced25687f6c2935871e9bbd0"
+  ],
+  "浙江卫视4K": [
+    "b8e1b245853527203d56ea7581bf5eb7f19954c7cc305c1d16700f75d32f4d56"
+  ],
+  "浙江卫视": [
+    "9b8426c9f80d2ae3407e032846f3178d09c62bb19a33dbac9a6015d655dbfb08"
+  ],
+  "天津卫视": [
+    "943b7a7e95839bb083b2f3f6b0cd3ee58c1ea69c944aa03d1224240f35a0f21e"
+  ],
+  "河北卫视": [
+    "021ae1b713f19a33459df00850b8e8b6622afacdd02e4850cc2c315061336629"
+  ],
+  "辽宁卫视": [
+    "1af6572c78ec5f72b3124d36d1f2044b40d9e156d43085c65fd22d731046cd5e"
+  ],
+  "贵州卫视": [
+    "437782583a2ad40339821680493589c62a67cd68f316318194b28f56aaef00a9"
+  ],
+  "重庆卫视": [
+    "64e951ecf31f3e3582fe28e0e74b2195c32c132526eb10449a2238bd88988ee8"
+  ],
+  "河南卫视": [
+    "cef29fbe1112514be094f38ed654ab7e67a42eca2fbd3ca9c2a2a4aa07d49532"
+  ],
+  "江西卫视": [
+    "d0f1c6cb1e553068e34b84249891fc8636a97732fac8875a941db68d297d8f8f"
+  ],
+  "东南卫视": [
+    "994e433aa3bb18cbc8d5b0cafff1c5b96b6b86e594d983761c37eb38a33e62fd"
+  ],
+  "安徽卫视": [
+    "acfe43af39eecd96ee1cc8fb34d0fe3a548a2b7ab01a14db13a875f19924dd3b"
+  ],
+  "湖北卫视": [
+    "fc9df351158ad1ebe2242ffccc14eeddb618ffbe9247859149d3e58bce144a30"
+  ],
+  "黑龙江卫视": [
+    "8f7442626f98d12f352ca0555aaea76975d7f49ee284a3a3bccf6fc7943d9ec5"
+  ],
+  "甘肃卫视": [
+    "8b5734f5df8ee1fce1f969ec14ea33f2dc226c537f125cd895a2dedf38b25a06"
+  ],
+  "海南卫视": [
+    "09b2fa60dc7f91fac499e43c2c0ed8b3054ee9e607584d9b85d19b97b7c3f3eb"
+  ],
+  "广西卫视": [
+    "a7a7ad7d99e18014645ba86578b4dc69055d313a345120300267731e9095e93f"
+  ],
+  "云南卫视": [
+    "2c60ee9cb4a047e738ad721978c28592b944cc5e60bbea1152a6b1a5ec977a8f"
+  ],
+  "吉林卫视": [
+    "33e26b87d14dc1c62ede628d2b3485f137a7ed5689c785e6a4284f84f16c60b2"
+  ],
+  "内蒙古卫视": [
+    "1e4d434f13d3b4f261a552b15f97241a2300aaeb2eb1468a8978f524b9904bef"
+  ],
+  "青海卫视": [
+    "1a4fbd042333bf2829c51c690077ef2718acc7a085973ec275529b00edbd93f2"
+  ],
+  "陕西卫视": [
+    "0783d31a2103ec3b461a895402cdf60587ccf49cf119febbf6d2cc28281507a0"
+  ],
+  "山西卫视": [
+    "4345cefd7a9de71b14f3f03fa97a27312b5e66d1e6ccff7a3fa5adf2e55435d4"
+  ],
+  "中国教育1台": [
+    "ae3556e9cd39299315e8ebf140c9ece287483969b6f188e3b43eb9dc26c2b51e"
+  ],
+  "中国教育4台": [
+    "1dac2323fda0a376041610093eed058f9e37e58cd14c449c3635c95576b3eecd"
+  ],
+  "金鹰卡通": [
+    "0eddd5503150cdb36e9dd35839a3d006ade5755a7c8661715a7797ebbbb150d3"
+  ],
+  "CGTN": [
+    "03e524a8e5bf5ab5c9e15852ec138b8046552b8ad867d946d8d5b3c7f4148220"
+  ],
+  "钱江频道": [
+    "031e38543f7b0757f43e1d5ac63057bf98728ac52bc5db1c10d606c0b49da51d"
+  ],
+  "浙江经济生活": [
+    "9f49152d712294c2d9ff1b20e8be4eff3b330909e4dd189666c44501e2188ad0"
+  ],
+  "浙江教科影视": [
+    "cdca8cb9532f5c09a0a78950daf977cbc5c425878f1f4e7ab707bdf704ca1fc4"
+  ],
+  "浙江民生休闲": [
+    "85fda4fea00dc6e3c5f66cdc457fc80a6d298c388dda07be5b37297f91637335"
+  ],
+  "浙江公共新闻": [
+    "e57f4fcdff68fb1c0058a31884a9d5a762242979da85a2c4f3e5c291f862f25a"
+  ],
+  "浙江少儿": [
+    "4b3ce0e0249d939c044e5b630426e15c153392732b69248285acca817138b754"
+  ],
+  "之江纪录": [
+    "b24239ae4592ee4cd8399db0f43329b484bf76d0c51c736b5d592ad9dde8d146"
+  ],
+  "杭州1综合": [
+    "253831ff87262672675f53e9711c250e70fa9685b9f83b500b204123ecae3589"
+  ],
+  "杭州2明珠": [
+    "de89269f5020e759ed4f3f271dc36efaadaa538c9c6d268dadd4dcdabc37196c"
+  ],
+  "杭州3生活": [
+    "c216c717714a17aad8739a430d46bf8779074e9a118e5b5b35463d07aa96cbd6"
+  ],
+  "杭州4影视": [
+    "b090158ad0731cf5737feed77dd45a9a2c42e6c86f5d0e1ffe448b107f7c7b21"
+  ],
+  "杭州5青少": [
+    "7a26fbb008578ef7024a3c81acd43997b6af99a9eacdda54a01f17d8fdc83415"
+  ],
+  "温州新闻综合": [
+    "f0bbec5e9dbe7f51f66bc977967ecf876a61bd077a58013d39dd251f39907273"
+  ],
+  "温州经济科技": [
+    "1db9639df9156b341db71b3c1a57320fc9eab85440e29cac7b2aadeb30178c32"
+  ],
+  "温州都市生活": [
+    "293ed85aed2c36a6877e7304de44bce423b43877f4c72413b40e22799560e116"
+  ],
+  "绍兴新闻综合": [
+    "e25f91200b60208c4716ad3037770096cd1b97d5c33108d938f223c186d3e91b"
+  ],
+  "金华新闻综合": [
+    "0cc90b31d3e104b9b6e8a687324ead56b1077626a96ca702355d490006c27246"
+  ],
+  "新动漫": [
+    "ef9caedb5701e9d3e58c72e90a02f5f89bb0fce5e57de59457f626f374be37b5"
+  ],
+  "足球频道": [
+    "2051377937b448bd8fbb1a320a2e78706456c03099ffc3b8f957b9f30c10cce8"
+  ]
+}

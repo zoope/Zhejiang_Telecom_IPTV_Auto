@@ -6,6 +6,7 @@ from __future__ import annotations
 import argparse
 import base64
 import csv
+import hashlib
 import json
 import re
 import sys
@@ -177,7 +178,13 @@ def build_catchup_source(
     return f"{base}?playseek={PLAYSEEK_TEMPLATE}"
 
 
+def replay_key(channel: str, stream: str, replay: str) -> str:
+    identity = "\n".join((channel, stream.split("?")[0], replay))
+    return hashlib.sha256(identity.encode()).hexdigest()
+
+
 def generate(config: dict[str, str], csv_source: str | None = None, unicast_source: str | None = None) -> str:
+    approved = json.loads(Path(__file__).with_name("approved_replays.json").read_text(encoding="utf-8"))
     multicast_source = csv_source or config["source_csv"]
     unicast_source = unicast_source or config.get("unicast_csv", "")
     multicast_rows = load_rows(read_text(multicast_source))
@@ -222,6 +229,8 @@ def generate(config: dict[str, str], csv_source: str | None = None, unicast_sour
             catchup_exclude_channels,
             allow_missing_timeshift,
         )
+        if catchup_source and replay_key(channel, stream, catchup_source) not in approved.get(channel, []):
+            catchup_source = ""
         catchup_attrs = f' catchup="default" catchup-source="{catchup_source}"' if catchup_source else ""
         output.append(
             f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-name="{tvg_name}" '

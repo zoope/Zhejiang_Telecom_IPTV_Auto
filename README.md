@@ -8,7 +8,7 @@
 - Logo 路径：`/Logo/频道.png`
 - EPG：`https://myepg.org/EPG/Zhejiang_Unicast.xml.gz`
 - FCC：绍兴电信华为平台 `115.233.42.69:8027`，直播地址附加 `?fcc=115.233.42.69:8027&fcc-type=huawei`
-- 单播回看：定期从上游 `Zhejiang_Unicast.csv` 读取 `ChannelURL_rtsp`。已有 `TimeShift=1` 的回放地址保持原来的路径；新增频道先使用 `/TVOD/` 验证，并对重定向链逐跳检查。经实测仍返回 404 的频道列入 `catchup_exclude_channels`，不发布误导性的回放参数；吉林卫视固定使用 `/TVOD/`。所有保留的回放地址都附加动态 `playseek`。
+- 每次更新读取上游单播 CSV。新增频道默认只发布直播。回看候选须经本地验证，再将完整频道名和 replay_key 生成的指纹加入 approved_replays.json。频道名、组播源或回看地址变更后需重新确认。初始名单沿用此前 58 条回看记录。
 
 订阅地址使用 GitHub Raw：
 
