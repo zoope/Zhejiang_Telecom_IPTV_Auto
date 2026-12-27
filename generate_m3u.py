@@ -4,24 +4,66 @@
 from __future__ import annotations
 
 import argparse
+import base64
 import csv
 import json
 import re
 import sys
+import time
 from collections import defaultdict
 from pathlib import Path
-from urllib.parse import urlsplit, urlunsplit
+from urllib.error import HTTPError, URLError
+from urllib.parse import quote, unquote, urlsplit, urlunsplit
 from urllib.request import Request, urlopen
 
 PLAYSEEK_TEMPLATE = "${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}"
 
 
+def github_contents_url(source: str) -> str | None:
+    parts = urlsplit(source)
+    path = parts.path.strip("/").split("/", 3)
+    if parts.hostname != "raw.githubusercontent.com" or len(path) != 4:
+        return None
+    owner, repo, ref, file_path = path
+    if not all((owner, repo, ref, file_path)) or parts.query or parts.fragment:
+        return None
+    return (f"https://api.github.com/repos/{owner}/{repo}/contents/"
+            f"{file_path}?ref={quote(unquote(ref), safe='')}")
+
+
 def read_text(source: str) -> str:
-    if source.startswith(("http://", "https://")):
-        request = Request(source, headers={"User-Agent": "zhejiang-iptv-m3u-updater/1.0"})
-        with urlopen(request, timeout=30) as response:
-            return response.read().decode("utf-8-sig")
-    return Path(source).read_text(encoding="utf-8-sig")
+    if not source.startswith(("http://", "https://")):
+        return Path(source).read_text(encoding="utf-8-sig")
+    fallback = github_contents_url(source)
+    # Retry transient failures only. The API fallback avoids the raw CDN.
+    endpoints = [(source, False)] + ([(fallback, True)] if fallback else [])
+    last_error: Exception | None = None
+    for endpoint, is_api in endpoints:
+        for attempt in range(3):
+            headers = {"User-Agent": "zhejiang-iptv-m3u-updater/1.0"}
+            if is_api:
+                headers["Accept"] = "application/vnd.github+json"
+            try:
+                with urlopen(Request(endpoint, headers=headers), timeout=20) as response:
+                    data = response.read()
+                if is_api:
+                    payload = json.loads(data)
+                    if payload.get("encoding") != "base64":
+                        raise ValueError("GitHub API did not return base64 file content")
+                    data = base64.b64decode(payload["content"])
+                return data.decode("utf-8-sig")
+            except HTTPError as error:
+                if error.code not in (429, 500, 502, 503, 504):
+                    raise
+                last_error = error
+            except (URLError, TimeoutError, ConnectionError) as error:
+                last_error = error
+            if attempt < 2:
+                print(f"Upstream unavailable; retry {attempt + 1}/2", file=sys.stderr)
+                time.sleep(2 ** attempt)
+        if not is_api and fallback:
+            print("Trying GitHub Contents API fallback", file=sys.stderr)
+    raise RuntimeError("Unable to read upstream after bounded retries") from last_error
 
 
 def clean_base(value: str) -> str:
